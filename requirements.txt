@@ -1,0 +1,9 @@
+streamlit>=1.40
+groq>=0.13
+pypdf>=5.0
+python-docx>=1.1
+beautifulsoup4>=4.12
+requests>=2.32
+gTTS>=2.5
+Pillow>=10.1
+imageio-ffmpeg>=0.5
